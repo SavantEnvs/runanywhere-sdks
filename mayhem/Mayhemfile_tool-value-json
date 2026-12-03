@@ -1,0 +1,9 @@
+project: savantenvs/runanywhere-sdks
+target: tool-value-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tool-value-json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tool_value_json
+    libfuzzer: true
+    timeout: 5

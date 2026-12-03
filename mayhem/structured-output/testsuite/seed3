@@ -1,0 +1,1 @@
+:Here you go: {"name":"Ada","age":36,"tags":["x","y"]} donetr{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","minimum":0}},"required":["name"]}tr{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","minimum":0}},"required":["name"]}

@@ -1,0 +1,9 @@
+project: savantenvs/runanywhere-sdks
+target: backend-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/backend-json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_backend_json
+    libfuzzer: true
+    timeout: 5

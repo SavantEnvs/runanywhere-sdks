@@ -1,0 +1,9 @@
+project: savantenvs/runanywhere-sdks
+target: llm-thinking
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/llm-thinking/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_llm_thinking
+    libfuzzer: true
+    timeout: 5

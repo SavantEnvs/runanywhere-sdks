@@ -1,0 +1,9 @@
+project: savantenvs/runanywhere-sdks
+target: model-registry
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/model-registry/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_model_registry
+    libfuzzer: true
+    timeout: 5

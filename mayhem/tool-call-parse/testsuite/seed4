@@ -1,0 +1,2 @@
+
+S<tool_call>{"tool":"get_weather","arguments":{"city":"Paris","days":3}}</tool_call>

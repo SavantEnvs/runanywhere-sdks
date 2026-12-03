@@ -1,0 +1,9 @@
+project: savantenvs/runanywhere-sdks
+target: solution-yaml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/solution-yaml/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_solution_yaml
+    libfuzzer: true
+    timeout: 5
